@@ -5334,66 +5334,6 @@
     ]
   },
   {
-    "internal_id": "van-kwaliteitsvolle-aanvangsbegeleiding-naar-begeleiding-van",
-    "title": "Van kwaliteitsvolle aanvangsbegeleiding naar begeleiding van een sterke inductiefase",
-    "language": "nl",
-    "price": "140.00",
-    "certificate_name": "",
-    "course_image": "https://www.kdg.be/sites/kdg/files/2025-05/Campus-zuid-panoramazaal-groepje-studenten-1.jpg",
-    "email": "petra.depesseroey@kdg.be",
-    "job_title": [
-      "Directeur",
-      "Aanvangsbegeleider",
-      "Beleidsmedewerker onderwijs",
-      "Pedagogisch ondersteuner",
-      "Starterscoach"
-    ],
-    "skills": "Inductiebeleid, Aanvangsbegeleiding, Werkbegeleiding, Leerbegeleiding, Intervisie, Professionalisering",
-    "audience": [
-      "Buitengewoon onderwijs",
-      "Kleuteronderwijs",
-      "Lager onderwijs",
-      "Ondersteuningsnetwerk onderwijs",
-      "Secundair Onderwijs"
-    ],
-    "domain_category": "Onderwijs",
-    "domain_subcategory": "Aanvangsbegeleiding",
-    "webaddress": "https://www.kdg.be/opleidingen/navormingen-en-studiedagen/van-kwaliteitsvolle-aanvangsbegeleiding-naar-begeleiding-van?utm_source=jobat&utm_medium=affiliate",
-    "degree_type": 0,
-    "duration_length": "1",
-    "duration_type": "days",
-    "provider": "Karel de Grote Hogeschool",
-    "course_type": 1,
-    "description": "<![CDATA[<p>De nieuwe Vlaamse maatregel rond de inductiefase biedt scholen kansen om startende leraren nog sterker te ondersteunen. Maar hoe geef je zon inductietraject concreet vorm?</p><p>Tijdens deze vorming ontdek je hoe inductie méér is dan een warm onthaal of praktische ondersteuning. We verkennen het verschil tussen inductie en klassieke aanvangsbegeleiding en zoomen in op de balans tussen werkbegeleiding en leerbegeleiding.</p><p>Je krijgt concrete handvatten om een sterk inductieprogramma uit te bouwen binnen jouw school of scholengemeenschap. We vertrekken vanuit praktijkvoorbeelden, actuele beleidskaders en interactieve uitwisseling tussen deelnemers. Deze vorming is een aanvulling op ons driedaags traject Kwaliteitsvolle aanvangsbegeleiding binnen onderwijs.</p>]]>",
-    "description_program": "<![CDATA[<p>Deel 1 — De fundamenten van inductie: we plaatsen de nieuwe Vlaamse maatregel binnen een bredere visie op startersbeleid en verkennen het verschil tussen onthaal, aanvangsbegeleiding en inductie.</p><p>Deel 2 — Bouwstenen van een sterk inductieprogramma: coaching, klasbezoeken, collegiale visitatie, co-teaching, intervisie, professionele leergemeenschappen en reflectiemomenten.</p><p>Deel 3 — Van visie naar organisatie: praktische organisatie van inductie binnen de schoolcontext met haalbare ingrepen.</p><p>Deel 4 — Methodieken voor dialoog en reflectie: deelnemers gaan actief aan de slag met methodieken die professionele dialoog, reflectie en intervisie ondersteunen.</p>]]>",
-    "description_extrainfo": "<![CDATA[<p>Deze vorming in jouw scholengemeenschap? Duurtijd: we zoeken samen naar data voor dit traject. Aantal deelnemers: samen te bespreken. Prijs: te bepalen op basis van je aanvraag. Geïnteresseerd? Mail eve.baert@kdg.be of vul het formulier in.</p><p>Opgelet! Je inschrijving is pas definitief wanneer je van ons een bevestigingsmail hebt ontvangen. Check ook zeker je spam.</p>]]>",
-    "job_function_category": 742,
-    "esco_category_code": 1345,
-    "nacebel_sector": "85.60",
-    "required_knowledge": "Voorkennis rond aanvangsbegeleiding en startersbeleid binnen onderwijs is aangewezen.",
-    "government_subsidy": "",
-    "location_and_date": [
-      {
-        "date_start": "2027-01-06",
-        "date_end": "2027-01-06",
-        "hours": "9.00 tot 16.00 u.",
-        "location_name": "Campus Zuid",
-        "location_address": "Brusselstraat 45",
-        "location_zip": "2018",
-        "location_city": "Antwerpen"
-      },
-      {
-        "date_start": "2027-05-18",
-        "date_end": "2027-05-18",
-        "hours": "9.00 tot 16.00 u.",
-        "location_name": "Campus Zuid",
-        "location_address": "Brusselstraat 45",
-        "location_zip": "2018",
-        "location_city": "Antwerpen"
-      }
-    ]
-  },
-  {
     "internal_id": "fijne-motoriek-trainen-om-vlot-te-leren-schrijven",
     "title": "Fijne motoriek trainen om vlot te leren schrijven",
     "language": "nl",
@@ -7535,6 +7475,66 @@
         "date_start": "2027-02-19",
         "date_end": "2027-02-19",
         "hours": "9.15 - 14.00 u.",
+        "location_name": "Campus Zuid",
+        "location_address": "Brusselstraat 45",
+        "location_zip": "2018",
+        "location_city": "Antwerpen"
+      }
+    ]
+  },
+  {
+    "internal_id": "van-kwaliteitsvolle-aanvangsbegeleiding-naar-begeleiding-van-een",
+    "title": "Van kwaliteitsvolle aanvangsbegeleiding naar begeleiding van een sterke inductiefase",
+    "language": "nl",
+    "price": "140.00",
+    "certificate_name": "",
+    "course_image": "https://www.kdg.be/sites/kdg/files/2025-05/Campus-zuid-panoramazaal-groepje-studenten-1.jpg",
+    "email": "eve.baert@kdg.be",
+    "job_title": [
+      "Directeur",
+      "Aanvangsbegeleider",
+      "Beleidsmedewerker onderwijs",
+      "Pedagogisch ondersteuner",
+      "Starterscoach"
+    ],
+    "skills": "Inductiebeleid, Aanvangsbegeleiding, Werkbegeleiding, Leerbegeleiding, Intervisie, Professionalisering",
+    "audience": [
+      "Buitengewoon onderwijs",
+      "Kleuteronderwijs",
+      "Lager onderwijs",
+      "Ondersteuningsnetwerk onderwijs",
+      "Secundair Onderwijs"
+    ],
+    "domain_category": "Onderwijs",
+    "domain_subcategory": "Aanvangsbegeleiding",
+    "webaddress": "https://www.kdg.be/opleidingen/navorming-en-studiedag/van-kwaliteitsvolle-aanvangsbegeleiding-naar-begeleiding-van-een?utm_source=jobat&utm_medium=affiliate",
+    "degree_type": 0,
+    "duration_length": "1",
+    "duration_type": "days",
+    "provider": "Karel de Grote Hogeschool",
+    "course_type": 1,
+    "description": "<![CDATA[<p>De nieuwe Vlaamse maatregel rond de inductiefase biedt scholen kansen om startende leraren nog sterker te ondersteunen. Maar hoe geef je zo’n inductietraject concreet vorm?</p><p>Tijdens deze vorming ontdek je hoe inductie méér is dan een warm onthaal of praktische ondersteuning. We verkennen het verschil tussen inductie en klassieke aanvangsbegeleiding en zoomen in op de balans tussen werkbegeleiding en leerbegeleiding.</p><p>Je krijgt concrete handvatten om een sterk inductieprogramma uit te bouwen binnen jouw school of scholengemeenschap. Welke professionalisering werkt? Hoe organiseer je intervisie? Welke activiteiten ondersteunen starters écht in hun professionele groei? En hoe creëer je voldoende draagvlak en structuur binnen je schoolteam?</p><p>We vertrekken vanuit praktijkvoorbeelden, actuele beleidskaders en interactieve uitwisseling tussen deelnemers.</p><p>Deze vorming is een aanvulling op ons driedaags traject Kwaliteitsvolle aanvangsbegeleiding binnen onderwijs.</p>]]>",
+    "description_program": "<![CDATA[<p>Deel 1 — De fundamenten van inductie: we plaatsen de nieuwe Vlaamse maatregel rond de inductiefase binnen een bredere visie op startersbeleid in onderwijs en verkennen het verschil tussen onthaal, aanvangsbegeleiding en inductie.</p><p>Deel 2 — Bouwstenen van een sterk inductieprogramma: coaching, klasbezoeken, collegiale visitatie, co-teaching, intervisie, professionele leergemeenschappen en reflectiemomenten, met inspirerende praktijkvoorbeelden.</p><p>Deel 3 — Van visie naar organisatie: de praktische organisatie van inductie binnen de schoolcontext, met kleine, haalbare ingrepen met grote impact.</p><p>Deel 4 — Methodieken voor dialoog en reflectie: deelnemers gaan actief aan de slag met methodieken die professionele dialoog, reflectie en intervisie ondersteunen.</p><p>Na het volgen van deze vorming:</p><ul><li>kan je werkbegeleiding en leerbegeleiding doelgericht inzetten binnen een inductietraject;</li><li>beschik je over concrete ideeën voor professionalisering, intervisie en begeleiding van startende leraren;</li><li>weet je hoe je een haalbaar en duurzaam inductieprogramma kan organiseren binnen jouw schoolcontext;</li><li>heb je methodieken in handen om professionele dialoog, reflectie en uitwisseling bij starters te stimuleren;</li><li>vertrek je met inspiratie én concrete handvatten om het inductiebeleid binnen jouw school verder vorm te geven.</li></ul>]]>",
+    "description_extrainfo": "<![CDATA[<p>Editie 1 op 6 januari 2027 is volzet. Editie 2 op 18 mei 2027. Telkens van 9.00 tot 16.00 u. op Campus Zuid, Brusselstraat 45, 2018 Antwerpen.</p><p>Prijs: 140 euro per persoon, inclusief een voucher voor onze koffie- en eetbar.</p><p>Deze vorming in jouw scholengemeenschap? Duurtijd: we zoeken samen naar data voor dit traject. Aantal deelnemers: samen te bespreken. Prijs: te bepalen op basis van je aanvraag. Geïnteresseerd? Mail eve.baert@kdg.be of vul het formulier in.</p><p>Opgelet! Je inschrijving is pas definitief wanneer je van ons een bevestigingsmail hebt ontvangen. Check ook zeker je spam.</p>]]>",
+    "job_function_category": 742,
+    "esco_category_code": 1345,
+    "nacebel_sector": "85.60",
+    "required_knowledge": "Voorkennis rond aanvangsbegeleiding en startersbeleid binnen onderwijs is aangewezen.",
+    "government_subsidy": "",
+    "location_and_date": [
+      {
+        "date_start": "2027-01-06",
+        "date_end": "2027-01-06",
+        "hours": "9.00 tot 16.00 u.",
+        "location_name": "Campus Zuid",
+        "location_address": "Brusselstraat 45",
+        "location_zip": "2018",
+        "location_city": "Antwerpen"
+      },
+      {
+        "date_start": "2027-05-18",
+        "date_end": "2027-05-18",
+        "hours": "9.00 tot 16.00 u.",
         "location_name": "Campus Zuid",
         "location_address": "Brusselstraat 45",
         "location_zip": "2018",
