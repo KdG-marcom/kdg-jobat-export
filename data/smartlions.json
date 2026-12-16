@@ -123,6 +123,69 @@
     "sessions": []
   },
   {
+    "internal_id": "antiwitwaswetgeving",
+    "title": "Antiwitwaswetgeving: verdiep je in de preventie en bestrijding van financiële criminaliteit",
+    "language": "NL",
+    "webaddress": "https://www.kdg.be/opleidingen/navorming-studiedag/antiwitwaswetgeving?utm_source=smartlions&utm_medium=affiliate",
+    "provider": "Karel de Grote Hogeschool",
+    "domain_category": "Bedrijfsbeheer",
+    "domain_subcategory": "Compliance en antiwitwas",
+    "duration_length": null,
+    "duration_type": "",
+    "course_type": 1,
+    "degree_type": 0,
+    "job_title": "['Accountant', 'Boekhouder', 'Belastingadviseur', 'Compliance officer']",
+    "job_function_category": 880,
+    "esco_category_code": "2411",
+    "nacebel_sector": "85592",
+    "price": 338.99,
+    "government_subsidy": "",
+    "skills": "Antiwitwaswetgeving, Compliance, Risicoanalyse, Detectie verdachte transacties",
+    "audience": "Bedrijfsleven",
+    "required_knowledge": "",
+    "certificate_name": "",
+    "email": "nausikaa.vandenbulcke@kdg.be",
+    "course_image": "https://www.kdg.be/sites/kdg/files/2025-05/Campus-zuid-panoramazaal-groepje-studenten-1.jpg",
+    "description": "<p>Witwassen en de financiering van terrorisme zijn grote uitdagingen voor de financiële sector. Als financieel professional speel je een belangrijke rol in de preventie daarvan.</p><p>In deze bijscholing leer je hoe je financiële criminaliteit herkent en hoe je gepast reageert.</p><ul><li>Krijg inzicht in de vormen en constructies van witwassen en financiering van terrorisme.</li><li>Ontwikkel een kritische blik om verdachte transacties en signalen te detecteren.</li><li>Duik in de Europese en Belgische wet- en regelgeving en de recente ontwikkelingen.</li><li>Ontdek welke maatregelen je als financieel professional kan/moet nemen.</li><li>Toets je kennis aan de hand van praktische voorbeelden en gevalstudies.</li></ul>",
+    "description_program": "<ul><li>Het fenomeen witwassen en terrorismefinanciering: vormen, constructies en evoluties.</li><li>De rol en verantwoordelijkheid van financiële professionals in de strijd tegen die illegale praktijken.</li><li>De Belgische en Europese regelgeving, inclusief de laatste ontwikkelingen.</li><li>Manieren om verdachte transacties te herkennen en beoordelen aan de hand van voorbeelden en gevalstudies.</li></ul><p>Docent: Kris Meskens, secretaris-generaal van de Cel voor Financiële Informatieverwerking (CFI).</p>",
+    "description_extrainfo": "<p><strong>Wanneer</strong></p><p>6 avondsessies, telkens van 18.00 tot 21.15 u.: 23 maart, 20 april, 27 april, 4 mei, 11 mei en 18 mei 2027, live op campus Groenplaats.</p><p><strong>Prijs</strong></p><p>338 euro + 0,99 euro softwarekost (vermelde prijs = totaal).</p><p><strong>Voor wie</strong></p><ul><li>Accountants</li><li>Boekhouders</li><li>Belastingadviseurs</li><li>En andere financiële professionals.</li></ul><p><strong>Na deze opleiding</strong></p><ul><li>Herken je de verschillende vormen van witwassen en terrorismefinanciering en weet je hoe je ermee moet omgaan.</li><li>Ben je ITAA-stagiair-accountant? Dan krijg je een attest permanente vorming.</li></ul><p>Deze bijscholing maakt deel uit van het postgraduaat Tax &amp; Accountancy Management. Inschrijven: kies voor Postgraduaten &gt; Tax &amp; Accountancy Management en daarna deeltraject Antiwitwaswetgeving. Finale datum om in te schrijven: 29 maart 2027.</p>",
+    "location_and_date": [
+      {
+        "date_start": "2027-03-23",
+        "date_end": "2027-05-18",
+        "hours": "18 tot 21.15 u.",
+        "location_name": "Campus Groenplaats",
+        "location_address": "",
+        "location_zip": "",
+        "location_city": "Antwerpen"
+      }
+    ],
+    "sessions": [
+      {
+        "date": "18/05/2027",
+        "sessionDescription": "Einddatum",
+        "sessionId": "antiwitwaswetgeving-end-2027-05-18",
+        "locationName": "Campus Groenplaats",
+        "address": "",
+        "zipCode": "",
+        "city": "Antwerpen",
+        "startTime": "",
+        "endTime": ""
+      },
+      {
+        "date": "23/03/2027",
+        "sessionDescription": "Startdatum",
+        "sessionId": "antiwitwaswetgeving-start-2027-03-23",
+        "locationName": "Campus Groenplaats",
+        "address": "",
+        "zipCode": "",
+        "city": "Antwerpen",
+        "startTime": "",
+        "endTime": ""
+      }
+    ]
+  },
+  {
     "internal_id": "assistent-accountant",
     "title": "Assistent Accountant",
     "language": "NL",
@@ -994,6 +1057,69 @@
     "sessions": []
   },
   {
+    "internal_id": "personenbelasting-leer-fiscale-regels-vertalen-naar-onderbouwd",
+    "title": "Personenbelasting: leer fiscale regels vertalen naar onderbouwd advies",
+    "language": "NL",
+    "webaddress": "https://www.kdg.be/opleidingen/navorming-en-studiedag/personenbelasting-leer-fiscale-regels-vertalen-naar-onderbouwd?utm_source=smartlions&utm_medium=affiliate",
+    "provider": "Karel de Grote Hogeschool",
+    "domain_category": "Bedrijfsbeheer",
+    "domain_subcategory": "Fiscaliteit",
+    "duration_length": null,
+    "duration_type": "",
+    "course_type": 4,
+    "degree_type": 0,
+    "job_title": "['Accountant', 'Boekhouder', 'Belastingadviseur', 'Financieel medewerker']",
+    "job_function_category": 880,
+    "esco_category_code": "2411",
+    "nacebel_sector": "85592",
+    "price": 677.98,
+    "government_subsidy": "",
+    "skills": "Personenbelasting, Fiscale wetgeving, Fiscaal advies, Belastingaangifte",
+    "audience": "Bedrijfsleven",
+    "required_knowledge": "",
+    "certificate_name": "",
+    "email": "nausikaa.vandenbulcke@kdg.be",
+    "course_image": "https://www.kdg.be/sites/kdg/files/2025-05/Campus-zuid-panoramazaal-groepje-studenten-1.jpg",
+    "description": "<p>Personenbelasting is meer dan een aangifte juist invullen. Als financieel professional moet je de fiscale regels kennen, wijzigingen opvolgen en die vertalen naar onderbouwd advies op maat van je klant.</p><p>In deze bijscholing verdiep je je fiscale kennis en pas je die meteen toe.</p><ul><li>Blijf mee met de nieuwste fiscale ontwikkelingen.</li><li>Bouw een stevige inhoudelijke basis op en test die via concrete toepassingen.</li><li>Neem deel aan 7 online avondlessen.</li><li>Krijg toegang tot een extra update over het aanslagjaar 2027 (op campus).</li><li>Laat je begeleiden door een ervaren fiscaal adviseur en hoofdredacteur van de Belastinggids.</li></ul>",
+    "description_program": "<p>Je leert fiscale regelgeving grondig begrijpen, de impact ervan op je cliënt inschatten en je kennis vertalen naar gepersonaliseerd advies.</p><p>In april 2027 staat er een extra sessie over aanslagjaar 2027 gepland. Je krijgt een overzicht van de meest recente fiscale wijzigingen en aandachtspunten.</p><p>Je docent is Pieter Debbaut, fiscaal adviseur bij Liantis en hoofd- en eindredacteur van de Belastinggids.</p>",
+    "description_extrainfo": "<p><strong>Wanneer</strong></p><p>7 online avondsessies van 18.00 tot 21.15 u. op 19 en 26 januari, 2, 9, 16 en 23 februari en 2 maart 2027. De sessie met update over aanslagjaar 2027 vindt plaats op 26 april 2027 van 18.30 tot 20.30 u. op campus.</p><p><strong>Prijs</strong></p><p>676 euro + 1,98 euro softwarekost (vermelde prijs = totaal).</p><p><strong>Voor wie</strong></p><ul><li>Accountants</li><li>Boekhouders</li><li>Belastingadviseurs</li><li>En andere financiële professionals.</li></ul><p><strong>Na deze opleiding</strong></p><ul><li>Je kent de belangrijkste fiscale regels.</li><li>Je kan je klanten professioneel advies op maat geven.</li></ul><p>Deze bijscholing maakt deel uit van het postgraduaat Tax &amp; Accountancy Management. Inschrijven: kies voor Postgraduaten &gt; Tax &amp; Accountancy Management en daarna deeltraject Personenbelasting. Finale datum om in te schrijven: 25 januari 2027.</p>",
+    "location_and_date": [
+      {
+        "date_start": "2027-01-19",
+        "date_end": "2027-04-26",
+        "hours": "18 tot 21.15 u. (online); update 26/4 18.30 tot 20.30 u. op campus",
+        "location_name": "Online",
+        "location_address": "",
+        "location_zip": "",
+        "location_city": ""
+      }
+    ],
+    "sessions": [
+      {
+        "date": "19/01/2027",
+        "sessionDescription": "Startdatum",
+        "sessionId": "personenbelasting-leer-fiscale-regels-vertalen-naar-onderbouwd-start-2027-01-19",
+        "locationName": "Online",
+        "address": "",
+        "zipCode": "",
+        "city": "",
+        "startTime": "",
+        "endTime": ""
+      },
+      {
+        "date": "26/04/2027",
+        "sessionDescription": "Einddatum",
+        "sessionId": "personenbelasting-leer-fiscale-regels-vertalen-naar-onderbouwd-end-2027-04-26",
+        "locationName": "Online",
+        "address": "",
+        "zipCode": "",
+        "city": "",
+        "startTime": "",
+        "endTime": ""
+      }
+    ]
+  },
+  {
     "internal_id": "pipetteren-celtelling-en-celkweek",
     "title": "Pipetteren, celtelling en celkweek",
     "language": "EN",
@@ -1090,7 +1216,7 @@
     "internal_id": "quality-in-life-science-production",
     "title": "Quality in Life Science Production",
     "language": "EN",
-    "webaddress": "https://www.kdg.be/opleidingen/micro-credentials/quality-life-science-production?utm_source=smartlions&utm_medium=affiliate",
+    "webaddress": "https://www.kdg.be/opleidingen/micro-credential/quality-life-science-production?utm_source=smartlions&utm_medium=affiliate",
     "provider": "Karel de Grote Hogeschool",
     "domain_category": "",
     "domain_subcategory": "",
