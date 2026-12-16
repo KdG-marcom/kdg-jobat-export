@@ -1032,7 +1032,7 @@
     "audience": "",
     "domain_category": "",
     "domain_subcategory": "",
-    "webaddress": "https://www.kdg.be/opleidingen/micro-credentials/quality-life-science-production?utm_source=jobat&utm_medium=affiliate",
+    "webaddress": "https://www.kdg.be/opleidingen/micro-credential/quality-life-science-production?utm_source=jobat&utm_medium=affiliate",
     "degree_type": 5,
     "duration_length": "",
     "duration_type": "",
@@ -1725,51 +1725,6 @@
     "location_and_date": []
   },
   {
-    "internal_id": "vroedvrouw-eerste-lijn",
-    "title": "Vroedvrouw in eerste lijn",
-    "language": "nl",
-    "price": "65.00",
-    "certificate_name": "",
-    "course_image": "https://www.kdg.be/sites/kdg/files/2025-05/Campus-zuid-panoramazaal-groepje-studenten-1.jpg",
-    "email": "info.vroedkunde@kdg.be",
-    "job_title": [
-      "Vroedvrouw",
-      "Zelfstandige vroedvrouw",
-      "Kraamverzorgende",
-      "Verpleegkundige"
-    ],
-    "skills": "Postnatale zorg, Borstvoedingsbegeleiding, Wondzorg, Mentale ondersteuning, Kennis rechten en plichten",
-    "audience": [
-      "Vroedvrouwen"
-    ],
-    "domain_category": "Vroedkunde",
-    "domain_subcategory": "Postnatale zorg in de eerste lijn",
-    "webaddress": "https://www.kdg.be/opleidingen/navorming-en-studiedag/vroedvrouw-eerste-lijn?utm_source=jobat&utm_medium=affiliate",
-    "degree_type": 0,
-    "duration_length": "1",
-    "duration_type": "days",
-    "provider": "Karel de Grote Hogeschool",
-    "course_type": 2,
-    "description": "<![CDATA[<p>Online vorming op dinsdag 13 april 2027.</p><ul><li>Mentale moeilijkheden in de perinatale periode is voor velen nog steeds een taboe. Hoe kunnen wij als vroedvrouw de verschillende moeilijkheden herkennen en gericht doorverwijzen indien nodig?</li><li>Hoe maak jij als vroedvrouw seksualiteit in de perinatale periode bespreekbaar? Op welke manier kunnen wij als zorgverlener hier op inspelen?</li></ul><p>Tijdens de namiddag worden er 4 sessies georganiseerd rond hedendaagse thema's:</p><ul><li>Wondzorg postpartum: do's &amp; dont's</li><li>Overschakelen van borst naar fles: tips &amp; tricks</li><li>Allergenen en borstvoeding: welke adviezen kunnen wij geven?</li><li>Wat zijn jouw rechten en plichten in de postpartum periode als zorgverlener?</li></ul>]]>",
-    "description_program": "<![CDATA[<ul><li>8.45 u.: Onthaal &amp; registratie</li><li>09.00 u.: Seksualiteit in het peripartum</li><li>10.30 u.: Pauze</li><li>10.50 u.: Mentale moeilijkheden in de perinatale periode</li><li>12.10 u.: Lunch</li><li>13 u.: Wondzorg postpartum: do's &amp; dont's</li><li>13.45 u.: Overschakelen van borst naar fles: tips &amp; tricks</li><li>14.30 u.: Pauze</li><li>14.50 u.: Allergenen &amp; borstvoeding: welke adviezen kunnen wij geven?</li><li>15.20 u.: Wat zijn jouw rechten en plichten in de postpartum periode als zorgverlener?</li><li>16.45 u.: Slotbeschouwing &amp; evaluatie</li></ul>]]>",
-    "description_extrainfo": "<![CDATA[<p>Online via Teams; een week op voorhand ontvang je een reminder met alle praktische info. Prijs: 65 euro per persoon incl. digitale syllabi; studenten kunnen aan 45 euro per persoon deelnemen. Inschrijvingen zijn nog niet geopend.</p><p>Op maat: deze vorming in jouw organisatie? Duurtijd, aantal deelnemers en prijs samen te bepalen. Mail sven.desmet@kdg.be of vul het formulier in.</p>]]>",
-    "job_function_category": 503,
-    "esco_category_code": 2221,
-    "nacebel_sector": "86.90",
-    "required_knowledge": "",
-    "government_subsidy": "",
-    "location_and_date": [
-      {
-        "date_start": "2027-04-13",
-        "date_end": "2027-04-13",
-        "hours": "8.45 tot 16.45 u.",
-        "location_name": "Online",
-        "location_address": "",
-        "location_zip": ""
-      }
-    ]
-  },
-  {
     "internal_id": "frans-voor-heterogene-klasgroepen-en-ex-okan-leerlingen",
     "title": "Frans voor heterogene klasgroepen en ex-OKAN-leerlingen (Vorming Défi!)",
     "language": "nl",
@@ -1985,7 +1940,7 @@
     ],
     "domain_category": "Verpleegkunde",
     "domain_subcategory": "Technische vaardigheden",
-    "webaddress": "https://www.kdg.be/opleidingen/navorming-en-studiedag/leren-hechten-voor-verpleegkundigen?utm_source=jobat&utm_medium=affiliate",
+    "webaddress": "https://www.kdg.be/opleidingen/navorming-studiedag/leren-hechten-voor-verpleegkundigen?utm_source=jobat&utm_medium=affiliate",
     "degree_type": 0,
     "duration_length": "",
     "duration_type": "",
@@ -2030,7 +1985,7 @@
       {
         "date_start": "2027-02-19",
         "date_end": "2027-02-19",
-        "hours": "9 tot 12.30 u. (nog 2 plaatsen)",
+        "hours": "9 tot 12.30 u. (VOLZET)",
         "location_name": "Campus Zuid",
         "location_address": "Brusselstraat 45",
         "location_zip": "2018",
@@ -2048,7 +2003,7 @@
       {
         "date_start": "2027-04-29",
         "date_end": "2027-04-29",
-        "hours": "9 tot 12.30 u.",
+        "hours": "9 tot 12.30 u. (nog 2 plaatsen)",
         "location_name": "Campus Zuid",
         "location_address": "Brusselstraat 45",
         "location_zip": "2018",
@@ -2710,7 +2665,7 @@
     ],
     "domain_category": "Onderwijs",
     "domain_subcategory": "Gedrag en zorg op school",
-    "webaddress": "https://www.kdg.be/opleidingen/navormingen-en-studiedagen/gedragsexpert-op-school?utm_source=jobat&utm_medium=affiliate",
+    "webaddress": "https://www.kdg.be/opleidingen/navorming-studiedag/gedragsexpert-op-school?utm_source=jobat&utm_medium=affiliate",
     "degree_type": 0,
     "duration_length": "5",
     "duration_type": "days",
@@ -2728,7 +2683,16 @@
       {
         "date_start": "2026-12-03",
         "date_end": "2027-02-24",
-        "hours": "9 - 16 u.",
+        "hours": "9 - 16 u. (editie 1 - VOLZET)",
+        "location_name": "KdG Campus Zuid",
+        "location_address": "Brusselstraat 45",
+        "location_zip": "2018",
+        "location_city": "Antwerpen"
+      },
+      {
+        "date_start": "2027-01-06",
+        "date_end": "2027-05-18",
+        "hours": "9 - 16 u. (editie 2)",
         "location_name": "KdG Campus Zuid",
         "location_address": "Brusselstraat 45",
         "location_zip": "2018",
@@ -2824,7 +2788,7 @@
     ],
     "domain_category": "Vroedkunde",
     "domain_subcategory": "Seksuele gezondheidszorg",
-    "webaddress": "https://www.kdg.be/opleidingen/navormingen-en-studiedagen/seksuele-zorgen-voor-vroedvrouwen-verpleegkundigen?utm_source=jobat&utm_medium=affiliate",
+    "webaddress": "https://www.kdg.be/opleidingen/navorming-studiedag/seksuele-zorgen-voor-vroedvrouwen-verpleegkundigen?utm_source=jobat&utm_medium=affiliate",
     "degree_type": 0,
     "duration_length": "",
     "duration_type": "",
@@ -2832,7 +2796,7 @@
     "course_type": 2,
     "description": "<![CDATA[<p>Wat dien je als vroedvrouw te weten omtrent seksuele zorgen?</p><ul><li>Als vroedvrouw begeleid je vrouwen en hun partners, voor, tijdens en na de bevalling.</li><li>Daarnaast geef je hen advies rond verschillende levensdomeinen die veranderen door een ouder te (willen) worden. En dit is onvermijdelijk ook seksualiteit. Helaas is dit thema nog steeds taboe.</li><li>Wat zijn de seksuele zorgen waar een koppel mee geconfronteerd kan worden? Welke zorgen ervaren koppels het meest na een bevalling?</li><li>Welke seksuele disfuncties kunnen koppels ervaren?</li><li>Hoe kan je als vroedvrouw advies geven?</li><li>Waar dien je van op de hoogte te zijn om kwalitatieve zorg te bieden met aandacht voor de seksuele relatie.</li></ul>]]>",
     "description_program": "<![CDATA[<ul><li>12.45 u.: Digitaal onthaal</li><li>13 u.: Seksuele zorgen deel 1</li><li>14.30 u.: Pauze</li><li>14.50 u.: Seksuele zorgen deel 2</li><li>16.20 u.: Slotbeschouwing & evaluatie</li></ul>]]>",
-    "description_extrainfo": "<![CDATA[<p>Op maat: deze vorming in jouw organisatie? Duurtijd, aantal deelnemers en prijs te bespreken. Mail sven.desmet@kdg.be.</p>]]>",
+    "description_extrainfo": "<![CDATA[<p>Studenten kunnen deelnemen aan 35 euro per persoon.</p><p>Op maat: deze vorming in jouw organisatie? Duurtijd, aantal deelnemers en prijs te bespreken. Mail sven.desmet@kdg.be.</p>]]>",
     "job_function_category": 503,
     "esco_category_code": 2221,
     "nacebel_sector": "86.90",
@@ -3388,6 +3352,51 @@
     ]
   },
   {
+    "internal_id": "mentorendag-vroedkunde",
+    "title": "Mentorendag Vroedkunde",
+    "language": "nl",
+    "price": "0.00",
+    "certificate_name": "",
+    "course_image": "https://www.kdg.be/sites/kdg/files/2025-05/Campus-zuid-panoramazaal-groepje-studenten-1.jpg",
+    "email": "stage.vroedkunde@kdg.be",
+    "job_title": [
+      "Vroedvrouw",
+      "Stagementor",
+      "Praktijklector vroedkunde"
+    ],
+    "skills": "Studentbegeleiding, Coaching, Verbindende communicatie, Feedback geven",
+    "audience": [
+      "Vroedvrouwen"
+    ],
+    "domain_category": "Vroedkunde",
+    "domain_subcategory": "Mentorschap en studentbegeleiding",
+    "webaddress": "https://www.kdg.be/mentorendag-vroedkunde?utm_source=jobat&utm_medium=affiliate",
+    "degree_type": 0,
+    "duration_length": "",
+    "duration_type": "",
+    "provider": "Karel de Grote Hogeschool",
+    "course_type": 1,
+    "description": "<![CDATA[<p>Net zoals vorig jaar slaan AP en KdG Hogeschool de handen in elkaar voor de mentorendag 2027, op donderdag 11 maart 2027 op KdG Campus Zuid.</p><p>Als ervaren vroedvrouw speel je een belangrijke rol in de begeleiding en ontwikkeling van toekomstige vroedvrouwen. Je deelt je kennis en ervaring, biedt ondersteuning en helpt studenten groeien in hun rol als zorgverlener. Maar hoe blijf je als vroedvrouw zelf groeien in die begeleidende rol?</p><p>Tijdens ons jaarlijks netwerkmoment staan leren, verbinden en samenwerken centraal. We nemen jullie mee in de vernieuwingen binnen de opleidingen Vroedkunde van KdG en AP Hogeschool en staan stil bij wat deze veranderingen betekenen voor de begeleiding van studenten op de werkvloer.</p><p>Daarnaast duiken we samen in de wereld van verbindende communicatie:</p><ul><li>Hoe ga je op een open en respectvolle manier in gesprek met studenten?</li><li>Hoe luister je met aandacht, geef je feedback en creëer je ruimte voor verbinding, ook wanneer gesprekken uitdagend worden?</li><li>Aan de hand van theoretische inzichten en interactieve oefeningen ontdekken we hoe je deze communicatiestijl concreet kan inzetten in je rol als mentor.</li></ul>]]>",
+    "description_program": "<![CDATA[<ul><li>8.30 - 9.00 u.: Ontvangst op KdG Campus Zuid</li><li>9.00 - 9.15 u.: Verwelkoming</li><li>9.15 - 9.45 u.: Curriculumhernieuwing</li><li>9.45 - 10.45 u.: Theorie verbindende communicatie</li><li>10.45 - 11.00 u.: Pauze</li><li>11.00 - 12.00 u.: Oefening verbindende communicatie</li><li>12.00 - 12.30 u.: Terugkoppeling in grote groep</li><li>12.30 - 13.30 u.: Lunch</li></ul>]]>",
+    "description_extrainfo": "<![CDATA[<p>Voor iedereen die KdG- en AP-studenten Vroedkunde begeleidt. Deelname is gratis.</p>]]>",
+    "job_function_category": 503,
+    "esco_category_code": 2221,
+    "nacebel_sector": "86.90",
+    "required_knowledge": "",
+    "government_subsidy": "",
+    "location_and_date": [
+      {
+        "date_start": "2027-03-11",
+        "date_end": "2027-03-11",
+        "hours": "8.30 u. tot 13.30 u.",
+        "location_name": "KdG campus zuid",
+        "location_address": "",
+        "location_zip": "",
+        "location_city": "Antwerpen"
+      }
+    ]
+  },
+  {
     "internal_id": "feedback-de-klas-verborgen-leerkansen",
     "title": "Feedback in de klas: verborgen leerkansen",
     "language": "nl",
@@ -3505,7 +3514,7 @@
     "price": "75.00",
     "certificate_name": "",
     "course_image": "https://www.kdg.be/sites/kdg/files/2025-05/Campus-zuid-panoramazaal-groepje-studenten-1.jpg",
-    "email": "petra.depesseroey@kdg.be",
+    "email": "deborah.neyens@kdg.be",
     "job_title": [
       "Kleuterleider",
       "Leerkracht kleuteronderwijs",
@@ -3518,7 +3527,7 @@
     ],
     "domain_category": "Onderwijs",
     "domain_subcategory": "Digitale didactiek",
-    "webaddress": "https://www.kdg.be/opleidingen/navormingen-en-studiedagen/een-digibord-de-kleuterklas?utm_source=jobat&utm_medium=affiliate",
+    "webaddress": "https://www.kdg.be/opleidingen/navorming-studiedag/een-digibord-de-kleuterklas?utm_source=jobat&utm_medium=affiliate",
     "degree_type": 0,
     "duration_length": "",
     "duration_type": "",
@@ -4627,51 +4636,6 @@
     "location_and_date": []
   },
   {
-    "internal_id": "urgentie-training-pre-eclampsie",
-    "title": "Urgentie training: pre-eclampsie",
-    "language": "nl",
-    "price": "65.00",
-    "certificate_name": "",
-    "course_image": "https://www.kdg.be/sites/kdg/files/2025-05/Campus-zuid-panoramazaal-groepje-studenten-1.jpg",
-    "email": "natalie.vanranst@kdg.be",
-    "job_title": [
-      "Vroedvrouw",
-      "Verpleegkundige verloskunde",
-      "Zorgverlener verloskunde"
-    ],
-    "skills": "Urgentietraining, Pre-eclampsie, Levensreddend handelen, CRM-principes, Communicatie in crisis, Simulatietraining",
-    "audience": [
-      "Vroedvrouwen"
-    ],
-    "domain_category": "Vroedkunde",
-    "domain_subcategory": "Urgentiezorg",
-    "webaddress": "https://www.kdg.be/opleidingen/navormingen-en-studiedagen/urgentie-training-pre-eclampsie?utm_source=jobat&utm_medium=affiliate",
-    "degree_type": 0,
-    "duration_length": "",
-    "duration_type": "",
-    "provider": "Karel de Grote Hogeschool",
-    "course_type": 1,
-    "description": "<![CDATA[<p>Als vroedvrouw hoop je ze nooit mee te maken: acute verloskundige noodsituaties. Maar áls ze zich voordoen, is het van levensbelang dat je rustig en systematisch reageert. In deze intensieve praktijkopleiding train je je reflexen, zodat je zelfs in de meest stresserende situaties doeltreffend en met vertrouwen kan handelen.</p><p>We starten met een kort, helder theoretisch kader, gebaseerd op de nieuwste inzichten en richtlijnen. Daarna duiken we meteen de praktijk in: je leert levensreddende handelingen toepassen, een noodsituatie coördineren en snel de juiste beslissingen nemen.</p><p>Naast technische vaardigheden besteden we uitgebreid aandacht aan communicatie tijdens urgenties. Je oefent individueel en in groep, onder begeleiding van ervaren docenten. We werken met realistische casussen en trainen in het KdG Skills Lab: een levensechte, hoogtechnologische simulatieomgeving.</p>]]>",
-    "description_program": "<![CDATA[<ul><li>8.45 u.: ontvangst</li><li>9 u.: Training deel 1</li><li>10.30 u.: pauze</li><li>10.45 u.: Training deel 2</li><li>11.45 u.: evaluatie en slotbeschouwing</li></ul>]]>",
-    "description_extrainfo": "<![CDATA[<p>Deze vorming in jouw organisatie? Duurtijd: we zoeken samen naar data voor dit traject. Aantal deelnemers: samen te bespreken. Prijs: te bepalen op basis van je aanvraag. Geïnteresseerd? Mail sven.desmet@kdg.be of vul het formulier in.</p>]]>",
-    "job_function_category": 503,
-    "esco_category_code": 2221,
-    "nacebel_sector": "86.90",
-    "required_knowledge": "",
-    "government_subsidy": "",
-    "location_and_date": [
-      {
-        "date_start": "2027-03-02",
-        "date_end": "2027-03-02",
-        "hours": "8.45 u. tot 12.00 u.",
-        "location_name": "Campus Zuid",
-        "location_address": "Brusselstraat 45",
-        "location_zip": "2018",
-        "location_city": "Antwerpen"
-      }
-    ]
-  },
-  {
     "internal_id": "zelfsturende-teams-en-andere-sprookjes",
     "title": "Zelfsturende teams en andere sprookjes",
     "language": "nl",
@@ -5034,7 +4998,7 @@
     ],
     "domain_category": "Vroedkunde",
     "domain_subcategory": "Urgentiezorg",
-    "webaddress": "https://www.kdg.be/opleidingen/navormingen-en-studiedagen/urgentietraining-schouderdystocie-reanimatie-van-de-neonaat?utm_source=jobat&utm_medium=affiliate",
+    "webaddress": "https://www.kdg.be/opleidingen/navorming-studiedag/urgentietraining-schouderdystocie-reanimatie-van-de-neonaat?utm_source=jobat&utm_medium=affiliate",
     "degree_type": 0,
     "duration_length": "",
     "duration_type": "",
@@ -6458,7 +6422,7 @@
     ],
     "domain_category": "Diversiteit",
     "domain_subcategory": "Diverssensitieve communicatie",
-    "webaddress": "https://www.kdg.be/opleidingen/navormingen-en-studiedagen/diverssensitieve-communicatie?utm_source=jobat&utm_medium=affiliate",
+    "webaddress": "https://www.kdg.be/opleidingen/navorming-studiedag/diverssensitieve-communicatie?utm_source=jobat&utm_medium=affiliate",
     "degree_type": 0,
     "duration_length": "",
     "duration_type": "",
@@ -6466,23 +6430,13 @@
     "course_type": 1,
     "description": "<![CDATA[<p>Diversiteit is vandaag een vanzelfsprekend onderdeel van onze samenleving, organisaties en hulpverleningscontexten. Toch verloopt communicatie niet altijd zoals we bedoelen. Onze identiteit, ervaringen en onbewuste vooroordelen beïnvloeden hoe we naar anderen kijken, luisteren en reageren.</p><ul><li>In deze vorming krijg je inzicht in de principes van divers-sensitieve communicatie en ontdek je hoe je inclusiever kan communiceren in teams en professionele relaties.</li><li>Je verkent de impact van identiteit, beeldvorming en onbewuste vooroordelen op communicatie.</li><li>Daarnaast versterk je vaardigheden zoals empathisch luisteren, perspectief nemen en verbindend communiceren.</li></ul><p>De aangereikte inzichten en handvatten zijn direct toepasbaar binnen zorg, welzijn, onderwijs en andere mensgerichte contexten.</p>]]>",
     "description_program": "<![CDATA[<ul><li>Introductie theoretische kernbegrippen aan de hand van werkvormen: superdiversiteit, meerstemmigheid, interculturele competenties, kruispuntdenken.</li><li>Kijken naar culturen door groepsopdracht: van etnocentrisme tot actief pluralisme.</li><li>TOPOI-handelingsmodel via casussen: divers-sensitieve communicatie op microniveau (één op één).</li><li>Handelingskader via casussen divers-sensitief handelen op mesoniveau (team en organisatie).</li></ul>]]>",
-    "description_extrainfo": "<![CDATA[<p>Op maat: Deze vorming in jouw organisatie? We zoeken samen naar data. Aantal deelnemers en prijs te bespreken. Mail elise.degroot@kdg.be. Je inschrijving is pas definitief wanneer je van ons een bevestigingsmail hebt ontvangen.</p>]]>",
+    "description_extrainfo": "<![CDATA[<p>Datum wordt nog meegedeeld. Campus Zuid, Brusselstraat 45, 2018 Antwerpen. Prijs: 80 euro per persoon, incl. digitale syllabus en cateringvoucher.</p><p>Op maat: Deze vorming in jouw organisatie? We zoeken samen naar data. Aantal deelnemers en prijs te bespreken. Mail elise.degroot@kdg.be. Je inschrijving is pas definitief wanneer je van ons een bevestigingsmail hebt ontvangen.</p>]]>",
     "job_function_category": 724,
     "esco_category_code": 2635,
     "nacebel_sector": "88.99",
     "required_knowledge": "",
     "government_subsidy": "",
-    "location_and_date": [
-      {
-        "date_start": "2027-01-08",
-        "date_end": "2027-01-08",
-        "hours": "9 tot 13 u.",
-        "location_name": "Campus Zuid",
-        "location_address": "Brusselstraat 45",
-        "location_zip": "2018",
-        "location_city": "Antwerpen"
-      }
-    ]
+    "location_and_date": []
   },
   {
     "internal_id": "supervisiesessie-armoedebewust-aan-de-slag-met-complexe",
@@ -6922,95 +6876,6 @@
     ]
   },
   {
-    "internal_id": "slaap-en-menopauze",
-    "title": "Slaap en menopauze",
-    "language": "nl",
-    "price": "",
-    "certificate_name": "",
-    "course_image": "https://www.kdg.be/sites/kdg/files/2025-05/Campus-zuid-panoramazaal-groepje-studenten-1.jpg",
-    "email": "liesbeth.dhooge@kdg.be",
-    "job_title": [
-      "Vroedvrouw",
-      "Menopauzeconsulent",
-      "Zorgverlener gezondheidszorg"
-    ],
-    "skills": "Menopauzezorg, Slaapproblemen, Evidence-based werken, Klachtenherkenning",
-    "audience": [
-      "Vroedvrouwen"
-    ],
-    "domain_category": "Vroedkunde",
-    "domain_subcategory": "Menopauzezorg",
-    "webaddress": "https://www.kdg.be/opleidingen/navorming-en-studiedag/slaap-en-menopauze?utm_source=jobat&utm_medium=affiliate",
-    "degree_type": 0,
-    "duration_length": "",
-    "duration_type": "",
-    "provider": "Karel de Grote Hogeschool",
-    "course_type": 2,
-    "description": "<![CDATA[<p>Veel vrouwen slapen tijdens de overgang slechter dan voorheen. Ze worden 's nachts wakker door opvliegers of nachtzweten, of vallen moeilijk opnieuw in slaap. Dat heeft gevolgen voor hun energie, stemming en welbevinden overdag.</p><p>In deze webinar ontdek je wat er gebeurt met slaap tijdens de menopauze.</p>]]>",
-    "description_program": "<![CDATA[<ul><li>Waarom slapen vrouwen in de menopauze vaak slechter?</li><li>Wat is de rol van opvliegers, nachtzweten en hormonale veranderingen?</li><li>Welke impact heeft slecht slapen op het dagelijks leven?</li><li>Hoe kan je vrouwen met slaapklachten begeleiden?</li></ul><p>Definitief programma en timing volgen.</p>]]>",
-    "description_extrainfo": "<![CDATA[]]>",
-    "job_function_category": 503,
-    "esco_category_code": 2221,
-    "nacebel_sector": "86.90",
-    "required_knowledge": "",
-    "government_subsidy": "",
-    "location_and_date": [
-      {
-        "date_start": "2027-03-11",
-        "date_end": "2027-03-11",
-        "hours": "avond",
-        "location_name": "Online",
-        "location_address": "",
-        "location_zip": ""
-      }
-    ]
-  },
-  {
-    "internal_id": "babys-en-slaap",
-    "title": "Baby´s en slaap",
-    "language": "nl",
-    "price": "",
-    "certificate_name": "",
-    "course_image": "https://www.kdg.be/sites/kdg/files/2025-05/Campus-zuid-panoramazaal-groepje-studenten-1.jpg",
-    "email": "liesbeth.dhooge@kdg.be",
-    "job_title": [
-      "Vroedvrouw",
-      "Verpleegkundige",
-      "Zorgverlener"
-    ],
-    "skills": "Babyslaap, Ouderbegeleiding, Perinatale zorg, Adviesvaardigheden",
-    "audience": [
-      "Verpleegkundigen",
-      "Vroedvrouwen"
-    ],
-    "domain_category": "Vroedkunde",
-    "domain_subcategory": "Perinatale zorg",
-    "webaddress": "https://www.kdg.be/opleidingen/navorming-en-studiedag/babys-en-slaap?utm_source=jobat&utm_medium=affiliate",
-    "degree_type": 0,
-    "duration_length": "",
-    "duration_type": "",
-    "provider": "Karel de Grote Hogeschool",
-    "course_type": 1,
-    "description": "<![CDATA[<p>Slaapt mijn baby genoeg? Is dit normaal? Het zijn vragen die ouders van jonge baby's dagelijks bezighouden. Slaaptekort weegt op het welbevinden van het hele gezin, en ouders krijgen vaak tegenstrijdig advies. Als zorgverlener ben je voor hen een belangrijk aanspreekpunt.</p><p>Tijdens deze studiedag krijg je een actueel en genuanceerd beeld van babyslaap, zodat je ouders met kennis en vertrouwen kan begeleiden.</p>]]>",
-    "description_program": "<![CDATA[<ul><li>Wat is normaal slapen voor een baby?</li><li>Hoe ontwikkelt het slaapritme zich in de eerste levensmaanden?</li><li>Wanneer is er sprake van een slaapprobleem?</li><li>Hoe geef je ouders advies dat werkt in hun gezin?</li></ul><p>Definitief programma en timing volgen.</p>]]>",
-    "description_extrainfo": "<![CDATA[]]>",
-    "job_function_category": 503,
-    "esco_category_code": 2221,
-    "nacebel_sector": "86.90",
-    "required_knowledge": "",
-    "government_subsidy": "",
-    "location_and_date": [
-      {
-        "date_start": "2027-02-16",
-        "date_end": "2027-02-16",
-        "hours": "",
-        "location_name": "KdG campus zuid",
-        "location_address": "",
-        "location_zip": ""
-      }
-    ]
-  },
-  {
     "internal_id": "voeding-en-supplementen-de-perimenopauze",
     "title": "Voeding en supplementen in de (peri)menopauze",
     "language": "nl",
@@ -7032,7 +6897,7 @@
     ],
     "domain_category": "Vroedkunde",
     "domain_subcategory": "Menopauzezorg",
-    "webaddress": "https://www.kdg.be/opleidingen/navorming-en-studiedag/voeding-en-supplementen-de-perimenopauze?utm_source=jobat&utm_medium=affiliate",
+    "webaddress": "https://www.kdg.be/opleidingen/navorming-studiedag/voeding-en-supplementen-de-perimenopauze?utm_source=jobat&utm_medium=affiliate",
     "degree_type": 0,
     "duration_length": "",
     "duration_type": "",
@@ -7079,7 +6944,7 @@
     ],
     "domain_category": "Vroedkunde",
     "domain_subcategory": "Perinatale zorg",
-    "webaddress": "https://www.kdg.be/opleidingen/navorming-en-studiedag/invisible-loss?utm_source=jobat&utm_medium=affiliate",
+    "webaddress": "https://www.kdg.be/opleidingen/navorming-studiedag/invisible-loss?utm_source=jobat&utm_medium=affiliate",
     "degree_type": 0,
     "duration_length": "",
     "duration_type": "",
@@ -7182,7 +7047,7 @@
     "duration_type": "",
     "provider": "Karel de Grote Hogeschool",
     "course_type": 5,
-    "description": "<![CDATA[<p>Aanbod op maat: van een onderbouwde bestuursscan naar een toekomstgericht ontwikkelplan voor scholen.</p><p>Hoe krijg je als schoolbestuur zicht op de kwaliteit van je functioneren? Hoe sterk sta je al vandaag, en waar liggen nog kansen om je eigen bestuurswerking verder te ontwikkelen? Met dit begeleidingstraject ondersteunen we schoolbesturen bij het evalueren van hun functioneren én het vertalen van inzichten naar een haalbaar ontwikkelplan.</p><p>Wat mag je verwachten:</p><ul><li>Een begeleide evaluatie van de bestuurswerking (bestuursscan).</li><li>Inzicht in sterktes, ontwikkelkansen en mogelijke kwetsbaarheden of spanningen.</li><li>Ondersteuning bij het verzamelen en interpreteren van relevante data.</li><li>Een heldere analyse en samenvatting.</li><li>Een concreet ontwikkelplan met prioriteiten voor verdere professionalisering.</li></ul><p>Thema's die aan bod komen:</p><ul><li>Rollen en verantwoordelijkheden binnen het bestuur.</li><li>Functioneren op verschillende beleidsdomeinen.</li><li>Beleidsvoerend vermogen.</li><li>Samenwerking tussen bestuur en directie.</li></ul><p>We werken steeds op maat van de context, de uitdagingen en de ambities van het bestuur. Afhankelijk van de vraag kan gewerkt worden met surveys, interviews, workshops of een combinatie hiervan.</p>]]>",
+    "description": "<![CDATA[<p>Aanbod op maat: van een onderbouwde bestuursscan naar een toekomstgericht ontwikkelplan voor schoolbesturen.</p><p>Hoe krijg je als schoolbestuur zicht op de kwaliteit van je functioneren? Hoe sterk sta je al vandaag, en waar liggen nog kansen om je eigen bestuurswerking verder te ontwikkelen? Met dit begeleidingstraject ondersteunen we schoolbesturen bij het evalueren van hun functioneren én het vertalen van inzichten naar een haalbaar ontwikkelplan.</p><p>Wat mag je verwachten:</p><ul><li>Een begeleide evaluatie van de bestuurswerking (bestuursscan).</li><li>Inzicht in sterktes, ontwikkelkansen en mogelijke kwetsbaarheden of spanningen.</li><li>Ondersteuning bij het verzamelen en interpreteren van relevante data.</li><li>Een heldere analyse en samenvatting.</li><li>Een concreet ontwikkelplan met prioriteiten voor verdere professionalisering.</li></ul><p>Thema's die aan bod komen:</p><ul><li>Rollen en verantwoordelijkheden binnen het bestuur.</li><li>Functioneren op verschillende beleidsdomeinen.</li><li>Beleidsvoerend vermogen.</li><li>Samenwerking tussen bestuur en directie.</li></ul><p>We werken steeds op maat van de context, de uitdagingen en de ambities van het bestuur. Afhankelijk van de vraag kan gewerkt worden met surveys, interviews, workshops of een combinatie hiervan.</p>]]>",
     "description_program": "<![CDATA[<p>Het traject kan modulair opgebouwd worden. Bij de start bepalen we samen welke stappen haalbaar en relevant zijn en welke perspectieven hoe betrokken moeten worden. Afhankelijk van de vraag kunnen naast bestuursleden ook de schoolleiding en andere betrokkenen worden bevraagd en/of bij de reflectie worden betrokken.</p><ul><li>Formule 1 – Onderzoeksplan: zelf aan de slag met de bestuursscan (module 1)</li><li>Formule 2 – Begeleide bestuursscan (module 1 + 2)</li><li>Formule 3 – Begeleide bestuursscan en ontwikkelplan (module 1 + 2 + 3)</li></ul><p><strong>Module 1: Het doel scherpstellen in een onderzoeksplan</strong> – samen bepalen wat het schoolbestuur wil bereiken met een bestuursscan en welke aanpak daarvoor geschikt is.</p><ul><li>Online intakegesprek met de voorzitter (en eventuele anderen) om context en belangrijkste vraagstukken te begrijpen (1 uur)</li><li>Live sessie met het schoolbestuur met een zelfevaluatieraamwerk en het bepalen van de doelstellingen van de bestuursscan (1,5 uur)</li><li>Onderzoeksplan met evaluatiethema's, doelstellingen en advies rond dataverzameling en -verwerking</li><li>Online mondelinge duiding van het onderzoeksplan aan de voorzitter (1 uur)</li></ul><p>Output: een evidence-informed onderzoeksplan om zelf mee aan de slag te gaan.</p><p><strong>Module 2: De werking in beeld brengen via een bestuursscan</strong> – betrouwbare en valide informatie verzamelen om een genuanceerd beeld te vormen over de huidige bestuurswerking.</p><ul><li>Data verzamelen in functie van de afgesproken aanpak (interviews en/of surveys)</li><li>Alle data analyseren tot een schriftelijke samenvatting</li><li>Mondelinge duiding van de samenvatting aan de voorzitter (1 uur)</li></ul><p>Output: een gestructureerde bestuursscan met de belangrijkste onderzoeksresultaten, sterktes en ontwikkelkansen, met benchmarks uit Vlaams onderzoek.</p><p><strong>Module 3: Samen komen tot een ontwikkelplan</strong> – samen betekenis geven aan de bevindingen en vertalen naar haalbare en prioritaire ontwikkelacties (halve dag, 3 uur).</p><ul><li>Mondelinge presentatie van de belangrijkste bevindingen aan het schoolbestuur</li><li>Aansluitende reflectieworkshop met het bestuur</li><li>Samen selecteren van max. drie prioritaire punten</li><li>Alles samenvatten in een concreet ontwikkelplan</li><li>Afsluitgesprek met de voorzitter (30 min.)</li></ul><p>Output: een beknopte samenvatting van de workshop en een ontwikkelplan met gedragen ontwikkelprioriteiten, toegewezen eigenaars, timings en opvolgindicatoren.</p><p>Elke formule omvat drie fysieke exemplaren van de zelfevaluatiegids Besturen met impact. De kosten daarvan zijn inbegrepen in de prijs.</p>]]>",
     "description_extrainfo": "<![CDATA[<p>Praktisch: data worden samen bepaald. Prijs te bepalen op basis van je aanvraag. De begeleiding is deels online, deels op locatie; verplaatsingskosten worden afzonderlijk voorzien.</p><p>Experten: Katelijne Barbier en Loth Van Den Ouweland.</p><p>Voor wie: schoolbesturen in het basis- en secundair onderwijs. Er zijn geen specifieke toelatingsvoorwaarden.</p><p>Na het volgen van deze navorming:</p><ul><li>Begrijp je welke factoren een effectieve bestuurswerking ondersteunen of belemmeren.</li><li>Heb je een meer objectief beeld van de sterktes en ontwikkelpunten van je schoolbestuur.</li><li>Ken je de prioriteiten voor verdere ontwikkeling.</li><li>Beschik je over een concreet ontwikkelplan.</li><li>Kan je gerichter werken aan een toekomstbestendige bestuursorganisatie.</li></ul><p>Het aanbod bouwt voort op het onderzoeksproject OBPWO Schoolbesturen. Inhoudelijke vragen: loth.vandenouweland@kdg.be. Praktische vragen: eve.baert@kdg.be.</p>]]>",
     "job_function_category": 742,
@@ -7296,6 +7161,334 @@
         "date_end": "2027-05-18",
         "hours": "9.00 tot 16.00 u.",
         "location_name": "Campus Zuid",
+        "location_address": "Brusselstraat 45",
+        "location_zip": "2018",
+        "location_city": "Antwerpen"
+      }
+    ]
+  },
+  {
+    "internal_id": "vroedvrouw-anno-2027-een-actuele-update-met-nieuwe-inzichten-en",
+    "title": "Vroedvrouw anno 2027: een actuele update met nieuwe inzichten en bevoegdheden voor elke vroedvrouw",
+    "language": "nl",
+    "price": "65.00",
+    "certificate_name": "",
+    "course_image": "https://www.kdg.be/sites/kdg/files/2025-05/Campus-zuid-panoramazaal-groepje-studenten-1.jpg",
+    "email": "sven.desmet@kdg.be",
+    "job_title": [
+      "Vroedvrouw",
+      "Zelfstandige vroedvrouw",
+      "Kraamverzorgende",
+      "Student vroedkunde"
+    ],
+    "skills": "Postnatale zorg, Seksuele gezondheid bespreken, Kennis rechten en plichten, Mentale ondersteuning, Cultuursensitieve zorg",
+    "audience": [
+      "Vroedvrouwen"
+    ],
+    "domain_category": "Vroedkunde",
+    "domain_subcategory": "Postnatale zorg in de eerste lijn",
+    "webaddress": "https://www.kdg.be/opleidingen/navorming-studiedag/vroedvrouw-anno-2027-een-actuele-update-met-nieuwe-inzichten-en?utm_source=jobat&utm_medium=affiliate",
+    "degree_type": 0,
+    "duration_length": "1",
+    "duration_type": "days",
+    "provider": "Karel de Grote Hogeschool",
+    "course_type": 2,
+    "description": "<![CDATA[<p>Het beroep van vroedvrouw blijft in beweging. Nieuwe inzichten, nieuwe bevoegdheden en veranderende verwachtingen van ouders. Als vroedvrouw sta je dicht bij gezinnen, in het ziekenhuis, in de praktijk of bij hen thuis. Je bent vaak de eerste bij wie ouders hun gevoelens en twijfels delen, of die vragen krijgt over seksualiteit na de bevalling. Toch zijn het onderwerpen die ouders zelden spontaan aankaarten.</p><p>Tijdens deze online vorming krijg je een update op maat van jouw noden vandaag. De sessies zijn interactief, met ruimte voor jouw vragen.</p><ul><li>Hoe maak je seksualiteit tijdens de zwangerschap en na de bevalling bespreekbaar?</li><li>Hoe stem je je zorg af op de diversiteit van gezinnen?</li><li>Wat zijn je rechten en plichten als vroedvrouw, en wat verandert er rond vaccinatie?</li><li>Hoe begeleid je ouders bij de overstap naar vaste voeding?</li><li>Welke psychische veranderingen horen bij zwangerschap en kraambed?</li><li>Wat betekent goede zorg, als je er met een zorgethische blik naar kijkt?</li></ul>]]>",
+    "description_program": "<![CDATA[<ul><li>8.45 u.: Online onthaal &amp; verwelkoming</li><li>9.00 u.: Seksualiteit bespreekbaar maken tijdens de zwangerschap en na de bevalling (Chloé De Bie)</li><li>10.15 u.: Diversiteit in de zorg (Narjes Madhloum)</li><li>11.30 u.: De vroedvrouw en het juridisch kader: rechten, plichten en de nieuwe bevoegdheid rond vaccinatie (Sofie Fantin)</li><li>13.15 u.: Van borst- of flesvoeding naar vaste voeding (Fien Janssens)</li><li>14.30 u.: Mentaal welzijn in de perinatale periode (Liesbeth van Kelst)</li><li>15.45 u.: Zorgethiek, een andere blik op zorg</li><li>16.45 u.: Slotbeschouwing &amp; evaluatie</li></ul>]]>",
+    "description_extrainfo": "<![CDATA[<p><strong>Prijs</strong></p><ul><li>Volledige dag incl. digitale syllabi: 65 euro per persoon.</li><li>Halve dag incl. digitale syllabi: 40 euro per persoon (keuze voor- of namiddag aanduiden bij inschrijving).</li></ul><p><strong>Voor wie</strong></p><p>Alle vroedvrouwen, in welke context je ook werkzaam bent: in het ziekenhuis, in de eerste lijn of elders. Studenten vroedkunde zijn ook welkom.</p><p><strong>Na deze online training</strong></p><ul><li>sta je sterker om seksualiteit bespreekbaar te maken bij (aanstaande) ouders.</li><li>ken je de normale psychische veranderingen in de perinatale periode en ondersteun je ouders daarin.</li><li>ben je op de hoogte van je rechten en plichten als vroedvrouw, en van de nieuwe bevoegdheid rond vaccinatie.</li><li>stem je je zorg beter af op gezinnen met diverse achtergronden.</li><li>begeleid je ouders bij de overgang naar vaste voeding.</li><li>kijk je met een zorgethische blik naar je eigen zorgpraktijk.</li></ul><p>Deze vorming kan ook op maat in jouw organisatie gegeven worden. Mail sven.desmet@kdg.be.</p>]]>",
+    "job_function_category": 503,
+    "esco_category_code": 2221,
+    "nacebel_sector": "86.90",
+    "required_knowledge": "",
+    "government_subsidy": "",
+    "location_and_date": [
+      {
+        "date_start": "2027-04-13",
+        "date_end": "2027-04-13",
+        "hours": "8.45 tot 17 u.",
+        "location_name": "Online via Teams",
+        "location_address": "",
+        "location_zip": ""
+      }
+    ]
+  },
+  {
+    "internal_id": "urgentietraining-pre-eclampsie",
+    "title": "Urgentietraining: pre-eclampsie",
+    "language": "nl",
+    "price": "65.00",
+    "certificate_name": "",
+    "course_image": "https://www.kdg.be/sites/kdg/files/2025-05/Campus-zuid-panoramazaal-groepje-studenten-1.jpg",
+    "email": "sven.desmet@kdg.be",
+    "job_title": [
+      "Vroedvrouw",
+      "Verpleegkundige verloskunde",
+      "Zorgverlener verloskunde"
+    ],
+    "skills": "Urgentietraining, Pre-eclampsie, Levensreddend handelen, CRM-principes, Communicatie in crisis, Simulatietraining",
+    "audience": [
+      "Vroedvrouwen"
+    ],
+    "domain_category": "Vroedkunde",
+    "domain_subcategory": "Urgentiezorg",
+    "webaddress": "https://www.kdg.be/opleidingen/navormingen-en-studiedagen/urgentietraining-pre-eclampsie?utm_source=jobat&utm_medium=affiliate",
+    "degree_type": 0,
+    "duration_length": "",
+    "duration_type": "",
+    "provider": "Karel de Grote Hogeschool",
+    "course_type": 1,
+    "description": "<![CDATA[<p>Als vroedvrouw hoop je ze nooit mee te maken: acute verloskundige noodsituaties. Maar áls ze zich voordoen, is het van levensbelang dat je rustig en systematisch reageert. In deze intensieve praktijkopleiding train je je reflexen, zodat je zelfs in de meest stresserende situaties doeltreffend en met vertrouwen kan handelen.</p><p>We starten met een kort, helder theoretisch kader, gebaseerd op de nieuwste inzichten en richtlijnen. Daarna duiken we meteen de praktijk in: je leert levensreddende handelingen toepassen, een noodsituatie coördineren en snel de juiste beslissingen nemen.</p><p>Naast technische vaardigheden besteden we uitgebreid aandacht aan communicatie tijdens urgenties. Hoe blijf je helder communiceren met het team? Hoe begeleid je de patiënt? En wat is de impact van zo'n ingrijpende situatie op iedereen die erbij betrokken is?</p><p>Je oefent individueel en in groep, onder begeleiding van ervaren docenten. We werken met realistische casussen en trainen in het KdG Skills Lab: een levensechte, hoogtechnologische simulatieomgeving waar je onbeperkt kan oefenen én fouten mag maken.</p>]]>",
+    "description_program": "<![CDATA[<ul><li>8.45 u.: ontvangst</li><li>9 u.: Training deel 1</li><li>10.30 u.: pauze</li><li>10.45 u.: Training deel 2</li><li>11.45 u.: evaluatie en slotbeschouwing</li></ul>]]>",
+    "description_extrainfo": "<![CDATA[<p><strong>Voor wie</strong></p><p>Alle zorgverleners werkzaam binnen de verloskunde. Er kan zowel individueel als in teamverband deelgenomen worden.</p><p><strong>Na het volgen van deze opleiding</strong></p><ul><li>Hanteer je een gestructureerde en doordachte aanpak in acute situaties.</li><li>Pas je levensreddende vaardigheden toe in realistische en stressvolle omstandigheden.</li><li>Zet je communicatie bewust in als sleutel tot samenwerking en veiligheid.</li><li>Ken je de pathofysiologie van pre-eclampsie en weet je welke observaties belangrijk zijn.</li><li>Kan je het evidence-based protocol toepassen op een casus.</li><li>Heb je oog voor samenwerken en communiceren volgens de CRM-principes.</li></ul><p>Deze vorming kan ook op maat in jouw organisatie gegeven worden. Mail sven.desmet@kdg.be.</p>]]>",
+    "job_function_category": 503,
+    "esco_category_code": 2221,
+    "nacebel_sector": "86.90",
+    "required_knowledge": "",
+    "government_subsidy": "",
+    "location_and_date": [
+      {
+        "date_start": "2027-03-02",
+        "date_end": "2027-03-02",
+        "hours": "8.45 tot 12 u.",
+        "location_name": "Campus Zuid",
+        "location_address": "Brusselstraat 45",
+        "location_zip": "2018",
+        "location_city": "Antwerpen"
+      }
+    ]
+  },
+  {
+    "internal_id": "personenbelasting-leer-fiscale-regels-vertalen-naar-onderbouwd",
+    "title": "Personenbelasting: leer fiscale regels vertalen naar onderbouwd advies",
+    "language": "nl",
+    "price": "677.98",
+    "certificate_name": "",
+    "course_image": "https://www.kdg.be/sites/kdg/files/2025-05/Campus-zuid-panoramazaal-groepje-studenten-1.jpg",
+    "email": "nausikaa.vandenbulcke@kdg.be",
+    "job_title": [
+      "Accountant",
+      "Boekhouder",
+      "Belastingadviseur",
+      "Financieel medewerker"
+    ],
+    "skills": "Personenbelasting, Fiscale wetgeving, Fiscaal advies, Belastingaangifte",
+    "audience": [
+      "Bedrijfsleven"
+    ],
+    "domain_category": "Bedrijfsbeheer",
+    "domain_subcategory": "Fiscaliteit",
+    "webaddress": "https://www.kdg.be/opleidingen/navorming-en-studiedag/personenbelasting-leer-fiscale-regels-vertalen-naar-onderbouwd?utm_source=jobat&utm_medium=affiliate",
+    "degree_type": 0,
+    "duration_length": "",
+    "duration_type": "",
+    "provider": "Karel de Grote Hogeschool",
+    "course_type": 4,
+    "description": "<![CDATA[<p>Personenbelasting is meer dan een aangifte juist invullen. Als financieel professional moet je de fiscale regels kennen, wijzigingen opvolgen en die vertalen naar onderbouwd advies op maat van je klant.</p><p>In deze bijscholing verdiep je je fiscale kennis en pas je die meteen toe.</p><ul><li>Blijf mee met de nieuwste fiscale ontwikkelingen.</li><li>Bouw een stevige inhoudelijke basis op en test die via concrete toepassingen.</li><li>Neem deel aan 7 online avondlessen.</li><li>Krijg toegang tot een extra update over het aanslagjaar 2027 (op campus).</li><li>Laat je begeleiden door een ervaren fiscaal adviseur en hoofdredacteur van de Belastinggids.</li></ul>]]>",
+    "description_program": "<![CDATA[<p>Je leert fiscale regelgeving grondig begrijpen, de impact ervan op je cliënt inschatten en je kennis vertalen naar gepersonaliseerd advies.</p><p>In april 2027 staat er een extra sessie over aanslagjaar 2027 gepland. Je krijgt een overzicht van de meest recente fiscale wijzigingen en aandachtspunten.</p><p>Je docent is Pieter Debbaut, fiscaal adviseur bij Liantis en hoofd- en eindredacteur van de Belastinggids.</p>]]>",
+    "description_extrainfo": "<![CDATA[<p><strong>Wanneer</strong></p><p>7 online avondsessies van 18.00 tot 21.15 u. op 19 en 26 januari, 2, 9, 16 en 23 februari en 2 maart 2027. De sessie met update over aanslagjaar 2027 vindt plaats op 26 april 2027 van 18.30 tot 20.30 u. op campus.</p><p><strong>Prijs</strong></p><p>676 euro + 1,98 euro softwarekost (vermelde prijs = totaal).</p><p><strong>Voor wie</strong></p><ul><li>Accountants</li><li>Boekhouders</li><li>Belastingadviseurs</li><li>En andere financiële professionals.</li></ul><p><strong>Na deze opleiding</strong></p><ul><li>Je kent de belangrijkste fiscale regels.</li><li>Je kan je klanten professioneel advies op maat geven.</li></ul><p>Deze bijscholing maakt deel uit van het postgraduaat Tax &amp; Accountancy Management. Inschrijven: kies voor Postgraduaten &gt; Tax &amp; Accountancy Management en daarna deeltraject Personenbelasting. Finale datum om in te schrijven: 25 januari 2027.</p>]]>",
+    "job_function_category": 880,
+    "esco_category_code": 2411,
+    "nacebel_sector": "85592",
+    "required_knowledge": "",
+    "government_subsidy": "",
+    "location_and_date": [
+      {
+        "date_start": "2027-01-19",
+        "date_end": "2027-04-26",
+        "hours": "18 tot 21.15 u. (online); update 26/4 18.30 tot 20.30 u. op campus",
+        "location_name": "Online",
+        "location_address": "",
+        "location_zip": ""
+      }
+    ]
+  },
+  {
+    "internal_id": "slaap-en-babys-een-actueel-en-genuanceerd-beeld-van-babyslaap-zodat",
+    "title": "Slaap en baby's: een actueel en genuanceerd beeld van babyslaap, zodat je ouders met kennis en vertrouwen kan begeleiden",
+    "language": "nl",
+    "price": "115.00",
+    "certificate_name": "",
+    "course_image": "https://www.kdg.be/sites/kdg/files/2025-05/Campus-zuid-panoramazaal-groepje-studenten-1.jpg",
+    "email": "sven.desmet@kdg.be",
+    "job_title": [
+      "Vroedvrouw",
+      "Verpleegkundige",
+      "Kraamverzorgende",
+      "Zorgverlener",
+      "Kinderopvangmedewerker"
+    ],
+    "skills": "Babyslaap, Ouderbegeleiding, Perinatale zorg, Adviesvaardigheden",
+    "audience": [
+      "Hulpverlening",
+      "Kinderopvang",
+      "Sociale sector",
+      "Verpleegkundigen",
+      "Vroedvrouwen",
+      "Zorgkundigen"
+    ],
+    "domain_category": "Vroedkunde",
+    "domain_subcategory": "Perinatale zorg",
+    "webaddress": "https://www.kdg.be/opleidingen/navorming-studiedag/slaap-en-babys-een-actueel-en-genuanceerd-beeld-van-babyslaap-zodat?utm_source=jobat&utm_medium=affiliate",
+    "degree_type": 0,
+    "duration_length": "1",
+    "duration_type": "days",
+    "provider": "Karel de Grote Hogeschool",
+    "course_type": 1,
+    "description": "<![CDATA[<p>Slapen als een baby, maar hoe dan? Slaapt mijn baby genoeg? Is dit normaal? Het zijn vragen die ouders van jonge baby's dagelijks bezighouden. Slaaptekort weegt op het welbevinden van het hele gezin, en ouders krijgen vaak tegenstrijdig advies. Als zorgverlener ben je voor hen een belangrijk aanspreekpunt.</p><p>Tijdens deze studiedag krijg je een actueel en genuanceerd beeld van babyslaap, zodat je ouders met kennis en vertrouwen kan begeleiden.</p><ul><li>Wat is normaal slapen voor een baby?</li><li>Hoe ontwikkelt het slaapritme zich in de eerste levensmaanden?</li><li>Wanneer is er sprake van een slaapprobleem?</li><li>Hoe geef je ouders advies op maat van hun gezin?</li><li>Slaaptraining of responsief ouderschap: wat zeg je tegen ouders?</li></ul>]]>",
+    "description_program": "<![CDATA[<ul><li>8.30 u.: Onthaal &amp; registratie</li><li>9.00 u.: Elk kind wil graag slapen: van slapeloze nachten naar haalbare oplossingen (Ina Van Humbeeck)</li><li>11.15 u.: Wetenschappelijke inzichten over slaap bij baby's en kinderen en de impact van slaaptekort bij ouders (Prof. Dr. Stijn Verhulst en onderzoekscentrum Zorg in Connectie)</li><li>13.00 u.: Ouderschap, werk en slapeloze nachten: in gesprek met Klaasje Meijer</li><li>14.45 u.: Hoe babyslaap écht werkt: wat baby's nodig hebben om te slapen (Anouk Van Nuffel)</li><li>16.45 u.: Slotbeschouwing en evaluatie</li></ul>]]>",
+    "description_extrainfo": "<![CDATA[<p><strong>Prijs</strong></p><p>115 euro per persoon incl. digitale syllabi en catering. Enkel studenten van het postgraduaat Menopauzeconsulent en Perinatale Coach kunnen gratis deelnemen.</p><p><strong>Voor wie</strong></p><p>Iedereen die professioneel ouders van baby's en jonge kinderen ondersteunt, in de zorg, het welzijnswerk of de kinderopvang:</p><ul><li>vroedvrouwen en kraamverzorgenden</li><li>verpleegkundigen op de materniteit, neonatologie en pediatrie, en in de thuiszorg</li><li>orthopedagogen, sociaal werkers en pedagogen van het jonge kind</li><li>medewerkers van Kind en Gezin, Huizen van het Kind en de kinderopvang</li></ul><p>Ook studenten van deze opleidingen zijn welkom.</p><p><strong>Na deze studiedag</strong></p><ul><li>heb je een actueel beeld van hoe babyslaap werkt en zich ontwikkelt.</li><li>kan je beter inschatten wanneer slaapgedrag extra aandacht of een doorverwijzing vraagt.</li><li>sta je sterker in gesprekken met ouders over slaap en slaaptekort.</li><li>ken je recente inzichten uit onderzoek en praktijk rond babyslaap.</li></ul>]]>",
+    "job_function_category": 503,
+    "esco_category_code": 2221,
+    "nacebel_sector": "86.90",
+    "required_knowledge": "",
+    "government_subsidy": "",
+    "location_and_date": [
+      {
+        "date_start": "2027-02-16",
+        "date_end": "2027-02-16",
+        "hours": "8.30 tot 17 u.",
+        "location_name": "KdG campus zuid",
+        "location_address": "",
+        "location_zip": ""
+      }
+    ]
+  },
+  {
+    "internal_id": "beweging-en-menopauze",
+    "title": "Beweging en menopauze: een frisse en praktijkgerichte kijk op bewegen bij vrouwen, van gezond ouder worden tot de (peri)menopauze",
+    "language": "nl",
+    "price": "35.00",
+    "certificate_name": "",
+    "course_image": "https://www.kdg.be/sites/kdg/files/2025-05/Campus-zuid-panoramazaal-groepje-studenten-1.jpg",
+    "email": "sven.desmet@kdg.be",
+    "job_title": [
+      "Vroedvrouw",
+      "Menopauzeconsulent",
+      "Verpleegkundige",
+      "Kinesitherapeut",
+      "Bewegingscoach"
+    ],
+    "skills": "Menopauzezorg, Bewegingsadvies, Gezondheidspromotie, Evidence-based werken",
+    "audience": [
+      "Vroedvrouwen"
+    ],
+    "domain_category": "Vroedkunde",
+    "domain_subcategory": "Menopauzezorg",
+    "webaddress": "https://www.kdg.be/opleidingen/navorming-studiedag/beweging-en-menopauze?utm_source=jobat&utm_medium=affiliate",
+    "degree_type": 0,
+    "duration_length": "",
+    "duration_type": "",
+    "provider": "Karel de Grote Hogeschool",
+    "course_type": 2,
+    "description": "<![CDATA[<p>Fit door de overgang, maar hoe dan? Bewegen is een van de sterkste hefbomen voor een goede gezondheid, op elke leeftijd. Het vrouwelijke lichaam heeft daarbij eigen noden, en die veranderen naarmate vrouwen ouder worden.</p><p>Tijdens dit interactieve webinar vertrekken we van de basis:</p><ul><li>Waarom is bewegen zo belangrijk voor onze gezondheid?</li><li>Wat is er anders aan bewegen bij vrouwen?</li><li>Hoe begin je eraan, en hoe blijf je in beweging?</li><li>Hoe draagt bewegen bij aan gezond ouder worden?</li><li>Wat verandert er in de perimenopauze, en welke rol kan beweging dan spelen?</li></ul><p>Zo krijg je een frisse en praktijkgerichte kijk op bewegen, voor de vrouwen die jij begeleidt. Tijdens de online vorming is er ruimte voor interactie en vragen op maat van jouw praktijk.</p>]]>",
+    "description_program": "<![CDATA[<ul><li>19.00 u.: Digitale verwelkoming &amp; registratie</li><li>19.15 u.: Beweging &amp; menopauze: een praktijkgerichte kijk op bewegen bij vrouwen, van de basis tot gezond ouder worden, met bijzondere aandacht voor de perimenopauze (An Stevens)</li><li>21.15 u.: Slotbeschouwing &amp; evaluatie</li></ul>]]>",
+    "description_extrainfo": "<![CDATA[<p><strong>Prijs</strong></p><p>35 euro per persoon incl. digitale syllabi. KdG-collega's kunnen gratis deelnemen.</p><p><strong>Voor wie</strong></p><p>Iedereen die professioneel vrouwen begeleidt of ondersteunt tijdens de overgang: vroedvrouwen, verpleegkundigen en menopauzeconsulenten; huisartsen, gynaecologen, apothekers, diëtisten en psychologen; kinesitherapeuten, ergotherapeuten en osteopaten; bewegings- en sportcoaches en leerkrachten lichamelijke opvoeding; preventieadviseurs, arbeidsgeneesheren, HR-medewerkers en vertrouwenspersonen; gezondheidspromotoren. Ook studenten van deze opleidingen zijn welkom.</p><p><strong>Na deze live webinar</strong></p><ul><li>Begrijp je waarom bewegen zo belangrijk is voor de gezondheid, en welke eigen noden vrouwen daarbij hebben.</li><li>Weet je hoe je vrouwen helpt om (opnieuw) in beweging te komen en te blijven.</li><li>Begrijp je welke rol beweging speelt bij gezond ouder worden.</li><li>Heb je een actueel beeld van wat er verandert in de perimenopauze, en hoe beweging daarbij kan ondersteunen.</li></ul>]]>",
+    "job_function_category": 503,
+    "esco_category_code": 2221,
+    "nacebel_sector": "86.90",
+    "required_knowledge": "",
+    "government_subsidy": "",
+    "location_and_date": [
+      {
+        "date_start": "2027-03-11",
+        "date_end": "2027-03-11",
+        "hours": "19 tot 21.30 u.",
+        "location_name": "Online",
+        "location_address": "",
+        "location_zip": ""
+      }
+    ]
+  },
+  {
+    "internal_id": "antiwitwaswetgeving",
+    "title": "Antiwitwaswetgeving: verdiep je in de preventie en bestrijding van financiële criminaliteit",
+    "language": "nl",
+    "price": "338.99",
+    "certificate_name": "",
+    "course_image": "https://www.kdg.be/sites/kdg/files/2025-05/Campus-zuid-panoramazaal-groepje-studenten-1.jpg",
+    "email": "nausikaa.vandenbulcke@kdg.be",
+    "job_title": [
+      "Accountant",
+      "Boekhouder",
+      "Belastingadviseur",
+      "Compliance officer"
+    ],
+    "skills": "Antiwitwaswetgeving, Compliance, Risicoanalyse, Detectie verdachte transacties",
+    "audience": [
+      "Bedrijfsleven"
+    ],
+    "domain_category": "Bedrijfsbeheer",
+    "domain_subcategory": "Compliance en antiwitwas",
+    "webaddress": "https://www.kdg.be/opleidingen/navorming-studiedag/antiwitwaswetgeving?utm_source=jobat&utm_medium=affiliate",
+    "degree_type": 0,
+    "duration_length": "",
+    "duration_type": "",
+    "provider": "Karel de Grote Hogeschool",
+    "course_type": 1,
+    "description": "<![CDATA[<p>Witwassen en de financiering van terrorisme zijn grote uitdagingen voor de financiële sector. Als financieel professional speel je een belangrijke rol in de preventie daarvan.</p><p>In deze bijscholing leer je hoe je financiële criminaliteit herkent en hoe je gepast reageert.</p><ul><li>Krijg inzicht in de vormen en constructies van witwassen en financiering van terrorisme.</li><li>Ontwikkel een kritische blik om verdachte transacties en signalen te detecteren.</li><li>Duik in de Europese en Belgische wet- en regelgeving en de recente ontwikkelingen.</li><li>Ontdek welke maatregelen je als financieel professional kan/moet nemen.</li><li>Toets je kennis aan de hand van praktische voorbeelden en gevalstudies.</li></ul>]]>",
+    "description_program": "<![CDATA[<ul><li>Het fenomeen witwassen en terrorismefinanciering: vormen, constructies en evoluties.</li><li>De rol en verantwoordelijkheid van financiële professionals in de strijd tegen die illegale praktijken.</li><li>De Belgische en Europese regelgeving, inclusief de laatste ontwikkelingen.</li><li>Manieren om verdachte transacties te herkennen en beoordelen aan de hand van voorbeelden en gevalstudies.</li></ul><p>Docent: Kris Meskens, secretaris-generaal van de Cel voor Financiële Informatieverwerking (CFI).</p>]]>",
+    "description_extrainfo": "<![CDATA[<p><strong>Wanneer</strong></p><p>6 avondsessies, telkens van 18.00 tot 21.15 u.: 23 maart, 20 april, 27 april, 4 mei, 11 mei en 18 mei 2027, live op campus Groenplaats.</p><p><strong>Prijs</strong></p><p>338 euro + 0,99 euro softwarekost (vermelde prijs = totaal).</p><p><strong>Voor wie</strong></p><ul><li>Accountants</li><li>Boekhouders</li><li>Belastingadviseurs</li><li>En andere financiële professionals.</li></ul><p><strong>Na deze opleiding</strong></p><ul><li>Herken je de verschillende vormen van witwassen en terrorismefinanciering en weet je hoe je ermee moet omgaan.</li><li>Ben je ITAA-stagiair-accountant? Dan krijg je een attest permanente vorming.</li></ul><p>Deze bijscholing maakt deel uit van het postgraduaat Tax &amp; Accountancy Management. Inschrijven: kies voor Postgraduaten &gt; Tax &amp; Accountancy Management en daarna deeltraject Antiwitwaswetgeving. Finale datum om in te schrijven: 29 maart 2027.</p>]]>",
+    "job_function_category": 880,
+    "esco_category_code": 2411,
+    "nacebel_sector": "85592",
+    "required_knowledge": "",
+    "government_subsidy": "",
+    "location_and_date": [
+      {
+        "date_start": "2027-03-23",
+        "date_end": "2027-05-18",
+        "hours": "18 tot 21.15 u.",
+        "location_name": "Campus Groenplaats",
+        "location_address": "",
+        "location_zip": "",
+        "location_city": "Antwerpen"
+      }
+    ]
+  },
+  {
+    "internal_id": "bouwen-aan-boa-50",
+    "title": "Bouwen aan BOA 5.0",
+    "language": "nl",
+    "price": "",
+    "certificate_name": "",
+    "course_image": "https://www.kdg.be/sites/kdg/files/2025-05/Campus-zuid-panoramazaal-groepje-studenten-1.jpg",
+    "email": "kris.devisscher@kdg.be",
+    "job_title": [
+      "BOA-regisseur",
+      "Verantwoordelijke buitenschoolse opvang",
+      "Beleidsmedewerker opvang",
+      "Begeleider buitenschoolse opvang",
+      "Schooldirecteur"
+    ],
+    "skills": "BOA-beleid, Buitenschoolse opvang, Kwaliteitsbeleid, Lokaal beleid, Vrije tijd kinderen",
+    "audience": [
+      "Buitengewoon onderwijs",
+      "Kinderopvang",
+      "Lager onderwijs",
+      "Secundair Onderwijs"
+    ],
+    "domain_category": "Kinderopvang",
+    "domain_subcategory": "Buitenschoolse opvang",
+    "webaddress": "https://www.kdg.be/opleidingen/navorming-studiedag/bouwen-aan-boa-50?utm_source=jobat&utm_medium=affiliate",
+    "degree_type": 0,
+    "duration_length": "1",
+    "duration_type": "days",
+    "provider": "Karel de Grote Hogeschool",
+    "course_type": 1,
+    "description": "<![CDATA[<p>Voor het vijfde jaar op rij bouwen we samen aan BOA. Dit jaar is anders. De kaap is gehaald. BOA is er. Je lokaal BOA-kader is helder. Wat nu?</p><p>Nu komt het erop aan de kwaliteit van opvang en activiteiten te blijven versterken én ervoor te zorgen dat je BOA-aanbod toegankelijk is voor elk kind én elk gezin. Hoe maak je daar werk van als regisseur, organisator, schooldirecteur of activiteitenaanbieder? Sprekers en praktijkvoorbeelden inspireren je om je BOA-ambities hoog te houden én concreet te maken. En naar goede gewoonte organiseren we terug een politiek debat met als kernvraag: op welke muren botsen de BOA-ambities in de praktijk?</p><p>Noteer 21 mei in je agenda. We zien je graag in Antwerpen voor de vijfde editie van Bouwen aan BOA.</p>]]>",
+    "description_program": "<![CDATA[]]>",
+    "description_extrainfo": "<![CDATA[<p>Vrijdag 21 mei 2027, 9 - 17 u., KdG Campus Zuid, Brusselstraat 45, 2018 Antwerpen. Programma en prijs volgen; via 'Hou me op de hoogte' blijf je op de hoogte.</p><p>Inhoudelijke vragen: kris.devisscher@kdg.be. Praktische vragen: nina.verbanck@kdg.be.</p>]]>",
+    "job_function_category": 722,
+    "esco_category_code": 5311,
+    "nacebel_sector": "88.91",
+    "required_knowledge": "",
+    "government_subsidy": "",
+    "location_and_date": [
+      {
+        "date_start": "2027-05-21",
+        "date_end": "2027-05-21",
+        "hours": "9 - 17 u.",
+        "location_name": "KdG Campus Zuid",
         "location_address": "Brusselstraat 45",
         "location_zip": "2018",
         "location_city": "Antwerpen"
